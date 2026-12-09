@@ -1,20 +1,20 @@
 {
-  "name": "coreapi",
-  "package": "coreapi",
-  "version": "1.0.0",
-  "title": "مكتبة coreapi — مكتبة coreapi للغة APL للغة APL",
-  "description": "مكتبة coreapi للغة APL. كلمات عربية للغة APL تلف حزمة coreapi.",
-  "entry": "coreapi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coreapi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coreapi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coreapi"
+ "name": "coreapi",
+ "package": "coreapi",
+ "version": "1.0.0",
+ "title": "مكتبة coreapi للغة APL",
+ "description": "مكتبة coreapi للغة APL. كلمات عربية للغة APL تلف حزمة coreapi.",
+ "entry": "coreapi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coreapi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coreapi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coreapi"
 }
