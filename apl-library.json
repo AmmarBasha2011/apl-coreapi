@@ -3,7 +3,7 @@
  "package": "coreapi",
  "version": "1.0.0",
  "title": "مكتبة coreapi للغة APL",
- "description": "مكتبة coreapi للغة APL. كلمات عربية للغة APL تلف حزمة coreapi.",
+ "description": "عميل لواجهة Core API بأسماء عربية: المصادقة الأساسية، وبالرمز، وبالجلسة.",
  "entry": "coreapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
